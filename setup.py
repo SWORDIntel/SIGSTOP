@@ -27,10 +27,11 @@ setup(
             "sig-prune-contact=sig_prune_contact.main:main",
         ],
     },
+    license="SWORD Restricted Source Licence v1.2 (SRSL-1.2)",
     classifiers=[
         "Development Status :: 3 - Alpha",
         "Intended Audience :: Developers",
-        "License :: OSI Approved :: MIT License",
+        "License :: Other/Proprietary License",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",

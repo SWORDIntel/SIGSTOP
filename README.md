@@ -443,7 +443,7 @@ See contributing guidelines in `CONTRIBUTING.md`
 
 ## License
 
-MIT License - See LICENSE file
+SWORD-owned original source in this distribution is provided under the [SWORD Restricted Source Licence v1.2 (SRSL-1.2)](LICENSE). Valid licence grants for previously distributed copies remain unchanged. Third-party components retain their respective licences.
 
 ## Support
 
